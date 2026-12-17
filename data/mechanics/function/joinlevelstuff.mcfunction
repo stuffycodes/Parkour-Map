@@ -1,5 +1,6 @@
 effect clear @s invisibility
 effect give @s minecraft:blindness 2 0 true
+function gui:inventoryupdated
 tag @s add startCountdown
 
 $execute as @e[type=marker,tag=levelMarker] if score @s levelMarker matches $(level) run tag @s add selectedLevel

@@ -33,6 +33,16 @@ execute if entity @s[tag=hasTnt] run function mechanics:tnt/givetnt
 # lvl46 - Shrink Guy
 execute as @s[tag=inRun,scores={level=46}] run item replace entity @s hotbar.4 with flow_banner_pattern[max_stack_size=1,custom_name={"color":"aqua","italic":false,"text":"Shrink Machine"},lore=[{"color":"gray","italic":false,"text":"Click to Shrink"}],consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
 
+# Selecting Level
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.0 with stone[item_model="air",max_stack_size=1,custom_name={"text":""},consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.1 with stone[item_model="air",max_stack_size=1,custom_name={"text":""},consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.2 with stone[item_model="air",max_stack_size=1,custom_name={"text":""},consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.3 with stone[item_model="air",max_stack_size=1,custom_name={"text":""},consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.4 with stone[item_model="air",max_stack_size=1,custom_name={"text":""},consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.5 with stone[item_model="air",max_stack_size=1,custom_name={"text":""},consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.6 with stone[item_model="air",max_stack_size=1,custom_name={"text":""},consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.7 with stone[item_model="air",max_stack_size=1,custom_name={"text":""},consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
+execute as @s[tag=selectingLevel] run item replace entity @s hotbar.8 with green_cushion[max_stack_size=1,custom_name={"text":"Spectate",color:"green",italic:false},lore=[{"color":"gray","italic":false,"text":"Click to Spectate"}],consumable={consume_seconds:100000,animation:"none",has_consume_particles:false}] 1
 
 
 #execute if score @s inventoryState matches 0 run item replace entity @s hotbar.8 with explorer_pottery_sherd[max_stack_size=1,custom_name={"color":"light_purple","italic":false,"text":"Level Selector"},lore=[{"color":"gray","italic":false,"text":"Click to go to level selection"}],food={nutrition:0,saturation:0,can_always_eat:true}] 1

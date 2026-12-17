@@ -48,7 +48,4 @@ gamerule natural_health_regeneration false
 
 execute as @a run function utils:returningplayer
 
-kill @e[type=interaction,tag=levelSelector]
-summon interaction 3 184 1 {Tags:["levelSelector"]}
-
-data merge storage dev:version {version:"0.4.0"}
+data merge storage dev:version {version:"0.4.1"}
