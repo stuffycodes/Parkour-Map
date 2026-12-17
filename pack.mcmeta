@@ -12,7 +12,7 @@
       ]
   },
   "pack": {
-      "min_format": [101, 1],
+      "min_format": [129, 0],
       "description": "Parkour Plots Datapack"
   }
 }
