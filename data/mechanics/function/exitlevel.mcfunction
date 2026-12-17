@@ -7,10 +7,10 @@ gamemode creative @s
 effect give @s invisibility infinite 0 true
 
 tag @s remove inRun
-scoreboard players set @s currentRunMilliseconds 0
-scoreboard players set @s currentRunTotalMillis 0
-scoreboard players set @s currentRunSeconds 0
-scoreboard players set @s currentRunMinutes 0
+scoreboard players reset @s currentRunMilliseconds
+scoreboard players reset @s currentRunTotalMillis
+scoreboard players reset @s currentRunSeconds
+scoreboard players reset @s currentRunMinutes
 
 execute store result storage mechanics:bossbar/remove id.id int 1 run scoreboard players get @s playerID 
 function mechanics:bossbar/remove with storage mechanics:bossbar/remove id

@@ -1,4 +1,4 @@
-$tag @s add finished_level_$(level)
+# $tag @s add finished_level_$(level)
 $execute as @e[type=marker,tag=levelMarker,scores={levelMarker=$(level)}] run tag @s add _tmpselected
 execute as @e[tag=_tmpselected] store result score _toBeat variables run data get entity @s data.tobeat 1
 $execute as @e[tag=_tmpselected] if score _toBeat variables matches $(time_total).. run tag @s add beaten
