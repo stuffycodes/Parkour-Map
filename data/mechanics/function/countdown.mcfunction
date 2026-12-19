@@ -35,4 +35,5 @@ attribute @s minecraft:movement_speed base set 0.1
 scoreboard players reset @s levelCountdown
 execute if score @s level matches 43 run function mechanics:snake/attemptstart
 execute if score @s level matches 44 run function mechanics:switchingblocks/attemptstart
+execute if score @s level matches 47 run function mechanics:laser/attemptstart
 function mechanics:startrun

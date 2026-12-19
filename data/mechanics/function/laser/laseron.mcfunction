@@ -1,1 +1,1 @@
-data merge entity @s {block_state: {Name: "red_concrete"}}
+data merge entity @s {view_range:1.0f}

@@ -17,6 +17,7 @@ function mechanics:bossbar/remove with storage mechanics:bossbar/remove id
 
 execute if score @s level matches 43 run schedule function mechanics:snake/attemptstop 1t
 execute if score @s level matches 44 run schedule function mechanics:switchingblocks/attemptstop 1t
+execute if score @s level matches 47 run schedule function mechanics:laser/attemptstop 1t
 
 scoreboard players reset @s level
 
